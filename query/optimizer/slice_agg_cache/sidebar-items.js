@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["MAX_SLICES","SLICE_COLUMN","SLICE_SECONDS","SLICE_TS_COLUMN"],"fn":["carry_scan_column","find_scan","ineligible","rewrite","skip","slice_agg_cache_enabled","slicing_range","split_slices"],"mod":["exec","identity","store"],"struct":["SliceAggCache"]};
